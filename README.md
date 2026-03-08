@@ -13,7 +13,6 @@ This project implements a multi-class image classification model capable of dist
 
 - `rps.ipynb`: The main notebook containing the CNN implementation and training flow.
 - `data/rps-cv-images/`: Dataset containing subdirectories for `rock`, `paper`, and `scissors`.
-- `sample.ipynb`: Reference notebook for general ML workflows.
 
 ## 🧠 Model Details
 
